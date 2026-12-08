@@ -33,9 +33,7 @@ The 3 drug × 3 protein encodings give 9 feature sets, each evaluated with both 
 | Model | Best feature set | Accuracy | ROC-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|---|
 | Random Forest | Count Morgan+AAC+DPC | 0.8053 | 0.8853 | 0.7823 | 0.7933 | 0.7878 |
-| XGBoost | _TODO_ | | | | | |
-
-<!-- Add a ROC curve or heatmap, e.g. ![Heatmap](figures/heatmap.png) -->
+| XGBoost | Count Morgan+AAC+DPC | 0.7242 | 0.8051 | 0.6785 | 0.7498 | 0.7124 |
 
 ## How to run
 
